@@ -142,23 +142,31 @@ This page highlights my first-author and corresponding-author publications.
 
 ## Selected Corresponding-Author Publications
 
-1. **Mitigating Knowledge Conflicts of Retrieval-Augmented Generation through Dual-Stage Confidence Measurement in Semantic Space**  
+TranComb: Transferring and Composing Single-Drug Perturbation
+Representations for Drug Synergy Prediction
+
+1. **TranComb: Transferring and Composing Single-Drug Perturbation Representations for Drug Synergy Prediction**  
+   Kun Chen, <u>Tengfei Ma</u>📧, Zhonghao Ren, Zhixiang Cheng, Xiaoqing Lian, Yujie Chen, Xiangxiang Zeng, Yiping Liu📧
+   *AAAI 2027* (Rate: ~13%) · Corresponding author · [Code]() · [Paper]()
+
+
+2. **Mitigating Knowledge Conflicts of Retrieval-Augmented Generation through Dual-Stage Confidence Measurement in Semantic Space**  
    Jia Zhang, Zhiheng Zhang, Zeao Ji, <u>Tengfei Ma</u>📧, Daojian Zeng📧  
    *COLM 2026* · Corresponding author · [Code](https://github.com/hnnuzhangjia/CMS-2) · [Paper](https://openreview.net/pdf?id=5o9JbvsF1x)
 
-2. **Expert-Inspired Multi-Agent Coordination for Multi-Objective Molecular Optimization**  
+3. **Expert-Inspired Multi-Agent Coordination for Multi-Objective Molecular Optimization**  
    Daojian Zeng, Tianle Li, <u>Tengfei Ma</u>📧, Jiahao Yang, Jiacai Yi, Xieping Gao, Lincheng Jiang📧, Xiangxiang Zeng  
    *AAAI 2026* (Oral; acceptance rate: 17.6%), CCF-A · Corresponding author · [Code](https://github.com/linjiadegou/MAMO) · [Paper](https://ojs.aaai.org/index.php/AAAI/article/view/40757)
 
-3. **VQH-AM: Vector Quantization-Augmented Heterogeneous Graph Learning for Antibody-Antigen Affinity Maturation Prediction**  
+4. **VQH-AM: Vector Quantization-Augmented Heterogeneous Graph Learning for Antibody-Antigen Affinity Maturation Prediction**  
    Zhuowen Zhen, <u>Tengfei Ma</u>📧, Jiaxuan Li, Dashun Zheng, Patrick Cheong-Iao Pang, Yiping Liu, Xiangxiang Zeng  
    *BIBM 2025*, Regular Paper, CCF-B · Corresponding author · [Code](https://github.com/zwzhen-hnu/VQH-AM) · [Paper](https://ieeexplore.ieee.org/document/11356250/)
 
-4. **Predicting Drug-Drug Interaction via Dual-Drugs Visual Representation**  
+5. **Predicting Drug-Drug Interaction via Dual-Drugs Visual Representation**  
    Lingxuan Xie, <u>Tengfei Ma</u>📧, Yuqin He, Yiping Liu, Xiangxiang Zeng  
    *Journal of Chemical Information and Modeling (JCIM)*, 2025, SCI-2 (Top) · Corresponding author · [Code](https://github.com/xielingxuan/Predicting-Drug-Drug-Interaction-via-Dual-Drugs-Visual-Representation) · [Paper](https://pubs.acs.org/doi/10.1021/acs.jcim.5c01467)
 
-5. **CausalMed: Causality-Based Personalized Medication Recommendation Centered on Patient Health State**  
+6. **CausalMed: Causality-Based Personalized Medication Recommendation Centered on Patient Health State**  
    Xiang Li, Shunpan Liang📧, Yu Lei, Chen Li, Yulei Hou, <u>Tengfei Ma</u>📧  
    *CIKM 2024*, CCF-B · Corresponding author · [Code](https://github.com/lixiang-222/CausalMed) · [Paper](https://dl.acm.org/doi/10.1145/3627673.3679542)
 

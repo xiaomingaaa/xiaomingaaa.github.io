@@ -82,20 +82,23 @@ My research interests mainly focus on Knowledge Graph, LLM, Agent and their appl
 
 <div style="height:30px;"></div>
 
-# Invited Talks
-$\text{Knowledge Understanding and Reasoning for Computational Drug Discovery
-}$ <br/>
-*Invited talk, Nanshan Respiratory Health Forum, May 2026*
+## Invited Talks
 
+### 2026
 
-$\text{Knowledge-enhanced Drug Discovery
-}$ <br/>
-*Invited talk, School of Robotics, Hunan University, April 2026*
+- **The Innovation Conference** · October 2026  
+  *LLM-driven Knowledge Reasoning for Computational Drug Discovery*
 
+- **Nanshan Respiratory Health Forum** · May 2026  
+  *Knowledge Understanding and Reasoning for Computational Drug Discovery*
 
-$\text{Knowledge Understanding and Reasoning for Drug Discovery
-}$ <br/>
-*Invited talk, School of Information Science, Yunnan Normal University, October 2025*
+- **School of Robotics, Hunan University** · April 2026  
+  *Knowledge-enhanced Drug Discovery*
+
+### 2025
+
+- **School of Information Science, Yunnan Normal University** · October 2025  
+  *Knowledge Understanding and Reasoning for Drug Discovery*
 
 # Awards
 * National Scholarship
