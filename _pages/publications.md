@@ -130,7 +130,7 @@ This page highlights my first-author and corresponding-author publications.
 
 5. **S2DN: Learning to Denoise Unconvincing Knowledge for Inductive Knowledge Graph Completion**  
    <u>Tengfei Ma</u>, Yujie Chen, Liang Wang, Xuan Lin, Bosheng Song, Xiangxiang Zeng  
-   *AAAI 2025* (Oral; acceptance rate: 4.63%), CCF-A · [Code](https://github.com/xiaomingaaa/SDN) · [Paper](https://dl.acm.org/doi/10.1609/aaai.v39i12.33346)
+   *AAAI 2025* (Oral; rate: 4.63%), CCF-A · [Code](https://github.com/xiaomingaaa/SDN) · [Paper](https://dl.acm.org/doi/10.1609/aaai.v39i12.33346)
 
 6. **Learning to Denoise Unreliable Interactions for Link Prediction on Biomedical Knowledge Graph**  
    <u>Tengfei Ma</u>, Yujie Chen, Wen Tao, Dashun Zheng, Xuan Lin, Patrick Cheong-Iao Pang, Yiping Liu, Yijun Wang, Bosheng Song, Xiangxiang Zeng  
@@ -142,13 +142,13 @@ This page highlights my first-author and corresponding-author publications.
 
 ## Selected Corresponding-Author Publications
 
-TranComb: Transferring and Composing Single-Drug Perturbation
-Representations for Drug Synergy Prediction
+1. **Divergent Evolution Paths for Multi-Objective Molecular Optimization**  
+   Jia Zhang, <u>Tengfei Ma</u>📧, Tianle Li, Zhiheng Zhang, Jiarui Lu, Lincheng Jiang, Xieping Gao, Daojian Zeng📧, Xiangxiang Zeng📧
+   *ICLR 2027* (Rate: 24%), CCF-A · Corresponding author · [Code](https://anonymous.4open.science/r/ATOM-41CE/README.md) · [Paper](https://arxiv.org/abs/2606.00008)
 
-1. **TranComb: Transferring and Composing Single-Drug Perturbation Representations for Drug Synergy Prediction**  
+2. **TranComb: Transferring and Composing Single-Drug Perturbation Representations for Drug Synergy Prediction**  
    Kun Chen, <u>Tengfei Ma</u>📧, Zhonghao Ren, Zhixiang Cheng, Xiaoqing Lian, Yujie Chen, Xiangxiang Zeng, Yiping Liu📧
-   *AAAI 2027* (Rate: ~13%) · Corresponding author · [Code]() · [Paper]()
-
+   *AAAI 2027* (Rate: ~13%), CCF-A · Corresponding author · [Code]() · [Paper]()
 
 2. **Mitigating Knowledge Conflicts of Retrieval-Augmented Generation through Dual-Stage Confidence Measurement in Semantic Space**  
    Jia Zhang, Zhiheng Zhang, Zeao Ji, <u>Tengfei Ma</u>📧, Daojian Zeng📧  
@@ -156,7 +156,7 @@ Representations for Drug Synergy Prediction
 
 3. **Expert-Inspired Multi-Agent Coordination for Multi-Objective Molecular Optimization**  
    Daojian Zeng, Tianle Li, <u>Tengfei Ma</u>📧, Jiahao Yang, Jiacai Yi, Xieping Gao, Lincheng Jiang📧, Xiangxiang Zeng  
-   *AAAI 2026* (Oral; acceptance rate: 17.6%), CCF-A · Corresponding author · [Code](https://github.com/linjiadegou/MAMO) · [Paper](https://ojs.aaai.org/index.php/AAAI/article/view/40757)
+   *AAAI 2026* (Oral; rate: 4.63%), CCF-A · Corresponding author · [Code](https://github.com/linjiadegou/MAMO) · [Paper](https://ojs.aaai.org/index.php/AAAI/article/view/40757)
 
 4. **VQH-AM: Vector Quantization-Augmented Heterogeneous Graph Learning for Antibody-Antigen Affinity Maturation Prediction**  
    Zhuowen Zhen, <u>Tengfei Ma</u>📧, Jiaxuan Li, Dashun Zheng, Patrick Cheong-Iao Pang, Yiping Liu, Xiangxiang Zeng  
