@@ -136,9 +136,9 @@ This page highlights my first-author and corresponding-author publications.
    <u>Tengfei Ma</u>, Yujie Chen, Wen Tao, Dashun Zheng, Xuan Lin, Patrick Cheong-Iao Pang, Yiping Liu, Yijun Wang, Bosheng Song, Xiangxiang Zeng  
    *IEEE Transactions on Knowledge and Data Engineering (TKDE)*, 2024, CCF-A · [Code](https://github.com/xiaomingaaa/BioKDN) · [Paper](https://arxiv.org/abs/2312.06682)
 
-<!-- 7. **KG-MTL: Knowledge Graph Enhanced Multi-task Learning for Molecular Interaction**  
+7. **KG-MTL: Knowledge Graph Enhanced Multi-task Learning for Molecular Interaction**  
    <u>Tengfei Ma</u>, Xuan Lin, Bosheng Song, Philip S. Yu, Xiangxiang Zeng  
-   *IEEE Transactions on Knowledge and Data Engineering (TKDE)*, 2022, CCF-A · [Code](https://github.com/xzenglab/KG-MTL) · [Paper](https://xiaomingaaa.github.io/files/KG-MTL.pdf) -->
+   *IEEE Transactions on Knowledge and Data Engineering (TKDE)*, 2022, CCF-A · [Code](https://github.com/xzenglab/KG-MTL) · [Paper](https://xiaomingaaa.github.io/files/KG-MTL.pdf)
 
 ## Selected Corresponding-Author Publications
 
