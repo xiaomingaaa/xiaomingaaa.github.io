@@ -16,7 +16,7 @@ I am a Ph.D. candidate in the Department of Computer Science at Hunan University
 
 My research interests mainly focus on Knowledge Graph, LLM, Agent and their application in biological problems. Currently I’m working on drug discovery and molecule edit/generation with model Transparency.
 
-# What’s new?
+<!-- # What’s new?
 
 
 <div style="max-height: 500px; overflow-y: auto; border: 2px solid #e0e0e0; border-radius: 8px; padding: 15px; background-color: #fafafa;">
@@ -82,7 +82,39 @@ My research interests mainly focus on Knowledge Graph, LLM, Agent and their appl
 </div>
 
 
-<div style="height:30px;"></div>
+<div style="height:30px;"></div> -->
+
+## Selected Papers
+
+[Full list on Google Scholar]({{ site.author.googlescholar }}) · 📧 Corresponding author
+
+### 2027
+
+- **Divergent Evolution Paths for Multi-Objective Molecular Optimization**<br>
+  Jia Zhang, <u>Tengfei Ma</u>📧, Tianle Li, Zhiheng Zhang, Jiarui Lu, Lincheng Jiang, Xieping Gao, Daojian Zeng📧, Xiangxiang Zeng📧<br>
+  *ICLR 2027* (24% acceptance rate), CCF-A · [Code](https://anonymous.4open.science/r/ATOM-41CE/README.md) · [Paper](https://arxiv.org/abs/2606.00008)
+
+- **TranComb: Transferring and Composing Single-Drug Perturbation Representations for Drug Synergy Prediction**<br>
+  Kun Chen, <u>Tengfei Ma</u>📧, Zhonghao Ren, Zhixiang Cheng, Xiaoqing Lian, Yujie Chen, Xiangxiang Zeng, Yiping Liu📧<br>
+  *AAAI 2027* (~13% acceptance rate), CCF-A
+
+### 2026
+
+- **SafeDrug: A Benchmark Dataset for Safety-Critical Pharmacological Reasoning in LLMs**<br>
+  <u>Tengfei Ma</u>, Yushan Yang, HOU Jiahao, Yujie Chen, Guanghui Ye, Xuanbai Ren, Yiping Liu, Bosheng Song, Xiangxiang Zeng<br>
+  *NeurIPS 2026 (ED track)*, CCF-A · [Project Page](https://loop113.github.io/safedrug-benchmark/)
+
+- **Expanding Knowledge Boundaries via LLM-Grounded Alignment for Drug Combination Recommendation**<br>
+  <u>Tengfei Ma</u>, Yuqin He, Zhonghao Ren, Bosheng Song, Qian Li, Xiangxiang Zeng<br>
+  *KDD 2026 (AI4Science)*, CCF-A · [Code](https://github.com/xiaomingaaa/LaCo) · [Paper](https://dl.acm.org/doi/10.1145/3770855.3818967)
+
+- **Mitigating Knowledge Conflicts of Retrieval-Augmented Generation through Dual-Stage Confidence Measurement in Semantic Space**<br>
+  Jia Zhang, Zhiheng Zhang, Zeao Ji, <u>Tengfei Ma</u>📧, Daojian Zeng📧<br>
+  *COLM 2026* · [Code](https://github.com/hnnuzhangjia/CMS-2) · [Paper](https://openreview.net/pdf?id=5o9JbvsF1x)
+
+- **Expert-Inspired Multi-Agent Coordination for Multi-Objective Molecular Optimization**<br>
+  Daojian Zeng, Tianle Li, <u>Tengfei Ma</u>📧, Jiahao Yang, Jiacai Yi, Xieping Gao, Lincheng Jiang📧, Xiangxiang Zeng<br>
+  *AAAI 2026* (Oral, 4.63% acceptance rate), CCF-A · [Code](https://github.com/linjiadegou/MAMO) · [Paper](https://ojs.aaai.org/index.php/AAAI/article/view/40757)
 
 ## Invited Talks
 
@@ -102,19 +134,20 @@ My research interests mainly focus on Knowledge Graph, LLM, Agent and their appl
 - **School of Information Science, Yunnan Normal University** · October 2025  
   *Knowledge Understanding and Reasoning for Drug Discovery*
 
-# Awards
+<!-- # Awards
 * National Scholarship
-* BYD Scholarship
+* BYD Scholarship -->
 
-# Professional Services
-* Served as reviewers for the Conference ICLR 2025/2026, AAAI 2026, ACM MM 2025, and NeurIPS 2025.
-* Served as reviewers for the Journal [npj Digital Medicine](https://www.nature.com/npjdigitalmed/), [Scientific Reports](https://www.nature.com/srep/), [Bioinformatics](https://academic.oup.com/bioinformatics), [Neural Network](https://bmcbioinformatics.biomedcentral.com/), and [IEEE Transactions on Big Data](https://bmcbioinformatics.biomedcentral.com/).
+## Service
+
+- **Conference reviewer** · ICLR 2025 and 2026, AAAI 2026, ACM MM 2025, and NeurIPS 2025.
+- **Journal reviewer** · [npj Digital Medicine](https://www.nature.com/npjdigitalmed/), [Scientific Reports](https://www.nature.com/srep/), [Bioinformatics](https://academic.oup.com/bioinformatics), Neural Networks, and IEEE Transactions on Big Data.
 
 
 
-# Acknowledgement
+<!-- # Acknowledgement
 My study cannot be possible without the support from my awesome friends, mentors, and collaborators! Check out some of them:
 * Prof. [Xiangxiang Zeng](https://scholar.google.com/citations?user=B20HBMIAAAAJ&hl=en), Prof. [Bosheng Song](https://scholar.google.com.hk/citations?user=n2szdRoAAAAJ&hl=zh-CN), Prof. [Jianxin Lin](https://scholar.google.com.hk/citations?user=ztdMYPcAAAAJ&hl=zh-CN)&[Yijun Wang]() at Hunan University
 * Prof. [Philip S. Yu](https://scholar.google.com/citations?user=D0lL1r0AAAAJ&hl=en) at the University of Illinons at Chicago, Prof. [Feixiong Cheng](https://scholar.google.com/citations?user=i83-SfgAAAAJ&hl=en) at Cleveland Clinic. Prof. [Patrick Cheong-Iao Pang](https://www.patrickpang.net/zh/) at Macao Polytechnic University. 
 * Prof. [Xuan Lin](https://scholar.google.com/citations?user=8B0t8AYAAAAJ&hl=en) at Xiangtan University, Dr. [Yujie Chen](https://scholar.google.com/citations?user=HM8YayEAAAAJ&hl=en) at Hunan University, and Dr. [Jianmin Wang](https://scholar.google.com/citations?user=4ajuBSkAAAAJ&hl=en) at Yonsei University 
-* Dr. [Wen Tao](https://aclanthology.org/people/wen-tao/unverified/) at Nanyang Technological University, Dr. [Xiang Song](https://scholar.google.com/citations?user=LyPpCKwAAAAJ&hl=en) at Amazon, and Dr. [Mufei Li](https://mufeili.github.io/) at Georgia Institute of Technology, Dr. Dashun Zheng at Macao Polytechnic University
+* Dr. [Wen Tao](https://aclanthology.org/people/wen-tao/unverified/) at Nanyang Technological University, Dr. [Xiang Song](https://scholar.google.com/citations?user=LyPpCKwAAAAJ&hl=en) at Amazon, and Dr. [Mufei Li](https://mufeili.github.io/) at Georgia Institute of Technology, Dr. Dashun Zheng at Macao Polytechnic University -->
