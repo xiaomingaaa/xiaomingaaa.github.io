@@ -116,6 +116,38 @@ My research interests mainly focus on Knowledge Graph, LLM, Agent and their appl
   Daojian Zeng, Tianle Li, <u>Tengfei Ma</u>📧, Jiahao Yang, Jiacai Yi, Xieping Gao, Lincheng Jiang📧, Xiangxiang Zeng<br>
   *AAAI 2026* (Oral, 4.63% acceptance rate), CCF-A · [Code](https://github.com/linjiadegou/MAMO) · [Paper](https://ojs.aaai.org/index.php/AAAI/article/view/40757)
 
+### 2025
+
+- **Self-supervised Blending Structural Context of Visual Molecules for Robust Drug Interaction Prediction**<br>
+  <u>Tengfei Ma</u>, Kun Chen, Yongsheng Zang, Yujie Chen, Xuanbai Ren, Bosheng Song, Hongxin Xiang, Yiping Liu, Xiangxiang Zeng<br>
+  *NeurIPS 2025*, CCF-A · [Code](https://github.com/xiaomingaaa/S2VM) · [Paper](https://neurips.cc/virtual/2025/loc/san-diego/poster/119726)
+
+- **Towards Synergistic Path-based Explanations for Knowledge Graph Completion: Exploration and Evaluation**<br>
+  <u>Tengfei Ma</u>, Xiang Song, Wen Tao, Mufei Li, Jiani Zhang, Xiaoqin Pan, Yijun Wang, Bosheng Song, Xiangxiang Zeng<br>
+  *ICLR 2025* (Full, 32.08% acceptance rate), CAAI-A · [Code](https://github.com/xiaomingaaa/KGExplainer) · [Paper](https://openreview.net/forum?id=WQvkqarwXi)
+
+- **S2DN: Learning to Denoise Unconvincing Knowledge for Inductive Knowledge Graph Completion**<br>
+  <u>Tengfei Ma</u>, Yujie Chen, Liang Wang, Xuan Lin, Bosheng Song, Xiangxiang Zeng<br>
+  *AAAI 2025* (Oral, 4.63% acceptance rate), CCF-A · [Code](https://github.com/xiaomingaaa/SDN) · [Paper](https://dl.acm.org/doi/10.1609/aaai.v39i12.33346)
+
+- **VQH-AM: Vector Quantization-Augmented Heterogeneous Graph Learning for Antibody-Antigen Affinity Maturation Prediction**<br>
+  Zhuowen Zhen, <u>Tengfei Ma</u>📧, Jiaxuan Li, Dashun Zheng, Patrick Cheong-Iao Pang, Yiping Liu, Xiangxiang Zeng<br>
+  *BIBM 2025*, Regular Paper, CCF-B · [Code](https://github.com/zwzhen-hnu/VQH-AM) · [Paper](https://ieeexplore.ieee.org/document/11356250/)
+
+- **Predicting Drug-Drug Interaction via Dual-Drugs Visual Representation**<br>
+  Lingxuan Xie, <u>Tengfei Ma</u>📧, Yuqin He, Yiping Liu, Xiangxiang Zeng<br>
+  *Journal of Chemical Information and Modeling (JCIM)*, 2025, SCI-2 (Top) · [Code](https://github.com/xielingxuan/Predicting-Drug-Drug-Interaction-via-Dual-Drugs-Visual-Representation) · [Paper](https://pubs.acs.org/doi/10.1021/acs.jcim.5c01467)
+
+### 2024
+
+- **Learning to Denoise Unreliable Interactions for Link Prediction on Biomedical Knowledge Graph**<br>
+  <u>Tengfei Ma</u>, Yujie Chen, Wen Tao, Dashun Zheng, Xuan Lin, Patrick Cheong-Iao Pang, Yiping Liu, Yijun Wang, Bosheng Song, Xiangxiang Zeng<br>
+  *IEEE Transactions on Knowledge and Data Engineering (TKDE)*, 2024, CCF-A · [Code](https://github.com/xiaomingaaa/BioKDN) · [Paper](https://arxiv.org/abs/2312.06682)
+
+- **CausalMed: Causality-Based Personalized Medication Recommendation Centered on Patient Health State**<br>
+  Xiang Li, Shunpan Liang📧, Yu Lei, Chen Li, Yulei Hou, <u>Tengfei Ma</u>📧<br>
+  *CIKM 2024*, CCF-B · [Code](https://github.com/lixiang-222/CausalMed) · [Paper](https://dl.acm.org/doi/10.1145/3627673.3679542)
+
 ## Invited Talks
 
 ### 2026
@@ -140,7 +172,7 @@ My research interests mainly focus on Knowledge Graph, LLM, Agent and their appl
 
 ## Service
 
-- **Conference reviewer** · ICLR 2025 and 2026, AAAI 2026, ACM MM 2025, and NeurIPS 2025.
+- **Conference reviewer** · ICLR 2025–2027, AAAI 2026, ACM MM 2025 and 2026, and NeurIPS 2025.
 - **Journal reviewer** · [npj Digital Medicine](https://www.nature.com/npjdigitalmed/), [Scientific Reports](https://www.nature.com/srep/), [Bioinformatics](https://academic.oup.com/bioinformatics), Neural Networks, and IEEE Transactions on Big Data.
 
 
